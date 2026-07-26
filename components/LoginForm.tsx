@@ -106,12 +106,6 @@ export function LoginForm() {
             </Button>
           </div>
         </form>
-        <p className="text-center text-xs text-[var(--color-muted-foreground)]">
-          Login uses the Next.js BFF and an encrypted httpOnly cookie. Set{" "}
-          <code className="rounded bg-[var(--color-muted)] px-1">ERPNEXT_SESSION_SECRET</code> in
-          production. For local dev, copy <code className="rounded bg-[var(--color-muted)] px-1">.env.example</code>{" "}
-          to <code className="rounded bg-[var(--color-muted)] px-1">.env.local</code>.
-        </p>
       </div>
     </div>
   );
